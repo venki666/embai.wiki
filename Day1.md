@@ -7,9 +7,10 @@ As is
 Math would be 
 The formula is $E = mc^2$.
 
-Large Math would be 
+Code would be 
 ```
-$E = mc^2 $
+sudo apt install python3-devtools
+sudo apt install pip
 ```
 
 
