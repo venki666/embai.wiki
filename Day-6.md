@@ -16,7 +16,7 @@ This is a ordered list
 2. Two again 
 
 
-This is a example of Math her
+This is a example of Math here
 
 $y = \beta_0 + \beta_1 * x_1 + \beta_2 * x_2$
 
