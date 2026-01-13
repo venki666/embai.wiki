@@ -2,7 +2,7 @@
 
 ## Data Collection
 
-** Bold Text**
+**Bold Text**
 
 *Italic*
 
